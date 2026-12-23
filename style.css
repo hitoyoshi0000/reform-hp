@@ -215,7 +215,7 @@ h1, h2, h3, p { margin: 0; }
   position: relative;
   min-height: 560px;
   overflow: hidden;
-  background: #f3ebdf url(assets/hero.jpg) right center / cover no-repeat;
+  background: #f3ebdf url(assets/hero-ldk.webp) right center / cover no-repeat;
 }
 .hero::before {
   content: "";
@@ -423,7 +423,7 @@ h1, h2, h3, p { margin: 0; }
   min-height: 280px;
   border-radius: 6px;
   overflow: hidden;
-  background: #f5ede2 url(assets/k1.jpg) right center / auto 100% no-repeat;
+  background: #f5ede2 url(assets/case01-after.webp) right center / auto 100% no-repeat;
 }
 .case-main::before {
   content: "";
@@ -504,7 +504,7 @@ h1, h2, h3, p { margin: 0; }
     display: block;
     width: 100%;
     aspect-ratio: 4 / 3;
-    background: #f3ebdf url(assets/hero.jpg) center / cover no-repeat;
+    background: #f3ebdf url(assets/hero-ldk.webp) center / cover no-repeat;
   }
   .hero__body { padding: 28px 20px 36px; background: linear-gradient(#f6efe5, #fbf8f3); }
   .hero__title { font-size: clamp(24px, 7vw, 30px); line-height: 1.55; letter-spacing: .04em; margin-bottom: 18px; }
